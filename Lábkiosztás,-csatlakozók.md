@@ -19,8 +19,24 @@ A gomb, a ledek és a TRIG jel megy a másik kábelen.
 ### jobb oldala: _D_ pinek (PORTD)
 
 *  3,5,6: _PWM_ pinek: ledek FET-jeinek meghajtása
-*  SoftwareSerial: maybe works on different pins.
+*  SoftwareSerial: maybe works on different pins: 4 TX, 7 RX
+*  D10 - Echo1
+*  spot led FET-je: 11-es, a fényerőszabályzáshoz
+ 
+Ugyanis a 3 és 11-es PWM lábak tartoznak a Timer2-höz, így magasabb frekis PWM lehetséges. Valószínűleg elég a `OCR2A` regiszterbe írni.
+
+[![Nano pinout](http://www.pighixxx.com/test/wp-content/uploads/2014/11/nano.png)](http://www.pighixxx.com/test/wp-content/uploads/2014/11/nano.png)
 
 ### szenzor csatik:
 
 * molex.
+
+> fordított polaritás ellen az 5V-os stab, a 7805 nem védett. (tested...) Nem éri meg a faxnit, fentről kell hozni az 5V-t.
+
+![pcb](https://raw.githubusercontent.com/legokor/okosbutor/handout_v3_spot_pwm/pcb_v3.jpg)
+
+## Remarks on PCB:
+
+* digital pin `D11` must be used instead of `D2`. (pwm capability)
+* easier to provide 5V supply for the sensors from here
+
