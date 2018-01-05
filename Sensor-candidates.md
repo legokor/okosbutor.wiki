@@ -26,7 +26,7 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 ## Infrared szenzorhoz
 
 *  Vishay azt írja hogy range is mérhető: [ezekkel a receiverekkel](http://www.vishay.com/company/press/releases/2010/100628irsensors/)
-
+* Ezek a szenzorok, pl. a [farnell](http://hu.farnell.com/vishay/tssp4p38/ir-sensor-small-for-proximity/dp/2251442)nél
 
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
