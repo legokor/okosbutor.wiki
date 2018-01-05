@@ -16,12 +16,17 @@ NXP, Murata, stb. AN-ek:
 * Kiváló [Murata AN](http://www.ee.columbia.edu/~kinget/EE6350_S14/DM6350_web/files/murata.pdf)
 *  [https://www.nxp.com/docs/en/application-note/AN4841.pdf](Nxp)
 *  Az itt tesztelt [Murata cucc](http://hu.farnell.com/1777668)
-
+*  Az [RS-nél](https://hu.rs-online.com/web/p/ultrahangos-kozelites-erzekelo/2370783/) baromi olcsók a Murata adók
 
 ***
 Hasznosnak tűnő források
 
 http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
+
+## Infrared szenzorhoz
+
+*  Vishay azt írja hogy range is mérhető: [ezekkel a receiverekkel](http://www.vishay.com/company/press/releases/2010/100628irsensors/)
+
 
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
