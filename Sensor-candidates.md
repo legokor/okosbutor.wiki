@@ -1,0 +1,27 @@
+## Ultrasonic principle
+
+
+Várható költségek: 1 db-ra, bruttó
+
+
+* [Prowave IC](http://www.farnell.com/datasheets/1714673.pdf) application circuit-tel
+
+* a fentiből egy [ajánlott](http://hu.farnell.com/1007356) adó/vevő
+* Sok-sok prowave cucc [összegyűjtve](http://www.unitronic.de/tl_files/unitronic/upload/newsletter/2016-1/Ultraschallwandler/Prowave-Produktuebersicht2016.pdf)
+
+***
+
+NXP, Murata, stb. AN-ek:
+
+* Kiváló [Murata AN](http://www.ee.columbia.edu/~kinget/EE6350_S14/DM6350_web/files/murata.pdf)
+*  [https://www.nxp.com/docs/en/application-note/AN4841.pdf](Nxp)
+*  Az itt tesztelt [Murata cucc](http://hu.farnell.com/1777668)
+
+
+***
+Hasznosnak tűnő források
+
+http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
+
+***
+Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
