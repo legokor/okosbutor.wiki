@@ -19,6 +19,16 @@ NXP, Murata, stb. AN-ek:
 *  Az [RS-nél](https://hu.rs-online.com/web/p/ultrahangos-kozelites-erzekelo/2370783/) baromi olcsók a Murata adók
 
 ***
+Texasos AN:
+
+*  ['83-ból ultrasonic ranging](http://www.datasheets360.com/pdf/7838364533499334183)
+*  [TL852](http://www.ti.com/product/TL852)
+
+***
+
+Ultrasonicos [prezi](http://slideplayer.com/slide/8957219/) egy cuki FPGA-s kóddal 
+***
+
 Hasznosnak tűnő források
 
 http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
