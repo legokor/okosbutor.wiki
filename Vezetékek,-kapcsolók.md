@@ -11,3 +11,9 @@ Ezzel akku pozitív pólusa a közös, és vagy az Ard-nak megy, vagy a töltő 
 
  - [ ] Fuse: holder jön tme-től.
  - [ ] Vékony vezeték kell a fenti spot lednek.
+
+
+***
+
+Olcsó molex, szinte tüskesor árban:
+[SPOX](http://hu.farnell.com/molex/50-37-5043/housing-crimp-receptacle-2-5mm/dp/9979565)
