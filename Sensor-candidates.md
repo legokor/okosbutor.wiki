@@ -56,6 +56,10 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 [magyar nyelven](https://www.muszeroldal.hu/measurenotes/infraglobal.pdf)
 
+[elte forras](http://elte.prompt.hu/sites/default/files/tananyagok/InfraredAstronomy/ch04.html)
+
+[Angol wiki](https://en.wikipedia.org/wiki/Thermal_radiation)
+
 
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
