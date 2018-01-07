@@ -50,7 +50,13 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 3. jelenleg rendelkezésre áll:
 
-[Vishay 150°-es emitter](http://hu.farnell.com/2504159) - ez sajnos nem erre való. [ld itt](http://www.vishay.com/docs/49976/49976_pt0405.pdf) Pontosabban: utána kell számolni hogy mi van.
+[TSAL6200](http://www.farnell.com/datasheets/2049868.pdf), elég szar iránykarakterisztikával de bika intenzitással.
+
+[Vishay 150°-es emitter](http://hu.farnell.com/2504159) - ez sajnos nem főként erre való. [ld itt](http://www.vishay.com/docs/49976/49976_pt0405.pdf) 
+
+Egyik se ajánlott ilyen feladatokra. Pontosabban: utána kell számolni hogy mi van.
+
+Viszont ez jó lehet, irányban és teljesítményben jó kompromisszum, venni lehetne talán [ilyet](http://www.farnell.com/datasheets/2245175.pdf), nagy teljesítményű.
 
 4. Reflexió
 
