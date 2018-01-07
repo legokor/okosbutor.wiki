@@ -54,6 +54,9 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 4. Reflexió
 
+**Vishay:** az [összes](https://www.vishay.com/docs/80107/80107.pdf) dolog ami csak lehet, itt van.
+
+
 [magyar nyelven](https://www.muszeroldal.hu/measurenotes/infraglobal.pdf)
 
 [elte forras](http://elte.prompt.hu/sites/default/files/tananyagok/InfraredAstronomy/ch04.html)
