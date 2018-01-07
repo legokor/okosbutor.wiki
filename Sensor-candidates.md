@@ -37,7 +37,7 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 1. Alapok
 
-    Fogalmak: [sugárerősség](https://hu.wikipedia.org/wiki/Sug%C3%A1rer%C5%91ss%C3%A9g), [u.e. angolul](https://en.wikipedia.org/wiki/Radiant_intensity)
+    Fogalmak: [sugárerősség](https://hu.wikipedia.org/wiki/Sug%C3%A1rer%C5%91ss%C3%A9g), [u.e. angolul](https://en.wikipedia.org/wiki/Radiant_intensity), fénymérés [módja](http://www.vishay.com/docs/80096/measurem.pdf) 
 
     Ahhoz, hogy a megfelelő teljesítményű infra emitting diode-ot válasszuk, a fentieknek világosnak kell lennie.
 
