@@ -50,7 +50,7 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 3. jelenleg rendelkezésre áll:
 
-[Vishay 150°-es emitter](http://hu.farnell.com/2504159) - ez sajnos nem erre való. [ld itt](http://www.vishay.com/docs/49976/49976_pt0405.pdf)
+[Vishay 150°-es emitter](http://hu.farnell.com/2504159) - ez sajnos nem erre való. [ld itt](http://www.vishay.com/docs/49976/49976_pt0405.pdf) Pontosabban: utána kell számolni hogy mi van.
 
 4. Reflexió
 
