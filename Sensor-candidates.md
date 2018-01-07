@@ -1,5 +1,5 @@
 ## Ultrasonic principle
-
+[basic](http://www.societyofrobots.com/sensors_sonar.shtml)
 
 Várható költségek: 1 db-ra, bruttó
 
@@ -70,4 +70,4 @@ Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmic
 ***
 ##Tanulság
 
-*  [Sharpról](http://www.societyofrobots.com/sensors_sharpirrange.shtml)
+*  [Sharpról](http://www.societyofrobots.com/sensors_sharpirrange.shtml), sunlight [response](http://www.societyofrobots.com/robotforum/index.php?topic=5812.0)
