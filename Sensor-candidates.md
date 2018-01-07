@@ -35,6 +35,14 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 ## Infrared szenzorhoz
 
+1. Alapok
+
+    Fogalmak: [sugárerősség](https://hu.wikipedia.org/wiki/Sug%C3%A1rer%C5%91ss%C3%A9g), [u.e. angolul](https://en.wikipedia.org/wiki/Radiant_intensity)
+
+    Ahhoz, hogy a megfelelő teljesítményű infra emitting diode-ot válasszuk, a fentieknek világosnak kell lennie.
+
+2. Appnote-ok:
+
 *  Vishay azt írja hogy range is mérhető: [ezekkel a receiverekkel](http://www.vishay.com/company/press/releases/2010/100628irsensors/)
 * Ezek a szenzorok, pl. a [farnell](http://hu.farnell.com/vishay/tssp4p38/ir-sensor-small-for-proximity/dp/2251442)nél
 * Nagyon fontos [Vishay app note](https://www.vishay.com/docs/80067/appoverview.pdf) hogy mire kell figyelni.
