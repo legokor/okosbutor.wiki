@@ -66,3 +66,8 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
+
+***
+##Tanulság
+
+*  [Sharpról](http://www.societyofrobots.com/sensors_sharpirrange.shtml)
