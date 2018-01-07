@@ -52,5 +52,10 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 [Vishay 150°-es emitter](http://hu.farnell.com/2504159)
 
+4. Reflexió
+
+[magyar nyelven](https://www.muszeroldal.hu/measurenotes/infraglobal.pdf)
+
+
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
