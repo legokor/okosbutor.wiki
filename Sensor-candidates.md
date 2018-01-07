@@ -74,6 +74,6 @@ Viszont ez jó lehet, irányban és teljesítményben jó kompromisszum, venni l
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
 
 ***
-##Tanulság
+## Tanulság
 
 *  [Sharpról](http://www.societyofrobots.com/sensors_sharpirrange.shtml), sunlight [response](http://www.societyofrobots.com/robotforum/index.php?topic=5812.0)
