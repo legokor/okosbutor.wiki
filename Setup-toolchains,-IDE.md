@@ -6,13 +6,14 @@ From freshly installed Windows....
 
 ## GCC compiler
 >Since Eclipse, and Eclipse based things not contain this, this must be downloaded.
-For Windows, `mingw-w64` can be used.
-[link](http://mingw-w64.org/doku.php/download/mingw-builds)
->Eclipse [help](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.cdt.doc.user%2Fconcepts%2Fcdt_c_before_you_begin.htm) references [MinGW](https://sourceforge.net/projects/mingw/files/Installer/) (without -64),  to install toolchains: `mingw 0.6.2` installer is a bit weird.
+>
+>Eclipse [help](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.cdt.doc.user%2Fconcepts%2Fcdt_c_before_you_begin.htm) references [Minimalist GNU for Windows](https://sourceforge.net/projects/mingw/files/Installer/): `mingw 0.6.2` installer is a bit weird but works.
+>
+>
+
 >The compiler access route must be added to `PATH` as follows:
 - see on [stackoverflow](https://stackoverflow.com/questions/5733220/how-do-i-add-the-mingw-bin-directory-to-my-system-path)
 - hungarian windows: környezeti változók -> `PATH` -> Edit, új sor: `C:\Program Files;C:\Winnt;C:\Winnt\System32;c:\mingw\bin` (Rendszerváltozókhoz)
-
 
 
 Addig to system path may not help Eclipse to find the MinGW, Eclipse must be set, too.
