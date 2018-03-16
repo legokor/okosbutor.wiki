@@ -17,7 +17,7 @@ For Windows, `mingw-w64` can be used.
 
 
 
-Addig to system path may not help Eclipse to find the MinGW
+Addig to system path may not help Eclipse to find the MinGW, Eclipse must be set, too.
 
 ## Setup Eclipse
  
