@@ -69,6 +69,8 @@ Viszont ez jó lehet, irányban és teljesítményben jó kompromisszum, venni l
 
 [Angol wiki](https://en.wikipedia.org/wiki/Thermal_radiation)
 
+5. Szabványok
+Lehet hogy érdemes az [RC-5](https://en.wikipedia.org/wiki/RC-5)-öt átfutni.
 
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
