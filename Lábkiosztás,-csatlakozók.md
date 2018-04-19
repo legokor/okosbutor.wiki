@@ -31,6 +31,9 @@ Ugyanis a 3 és 11-es PWM lábak tartoznak a Timer2-höz, így magasabb frekis P
 
 * molex.
 
+Candidates:
+* [Molex Micro-Lock Plus](https://www.mouser.com/pdfdocs/987651-8111.pdf)
+
 ### szenzor kábel
 [HELUKABEL 18035](https://www.tme.eu/hu/details/liyy8x0.25/tobberes-nem-arnyekolt-vezetekek/helukabel/18035/) - 24AWG 8 eres
 Maybe 12 eres:
