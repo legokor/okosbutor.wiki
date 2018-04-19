@@ -72,6 +72,9 @@ Viszont ez jó lehet, irányban és teljesítményben jó kompromisszum, venni l
 5. Szabványok
 Lehet hogy érdemes az [RC-5](https://en.wikipedia.org/wiki/RC-5)-öt átfutni.
 
+6. Kapcsolás
+[Si2302DDS](http://www.farnell.com/datasheets/2049391.pdf?_ga=2.159892925.142447262.1524147173-1364375693.1524147173) Vishay
+
 ***
 Egyéb: szivattyúmeghajtáshoz kellene valami ([ez](http://hu.farnell.com/stmicroelectronics/x-nucleo-ihm07m1/3ph-brushless-dc-motor-driver/dp/2818310) nem biztos h jo)
 
