@@ -36,6 +36,7 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 ## Infrared szenzorhoz
 
 ### [VSLB3940](http://www.vishay.com/ppg?81931&documents)
+### [TSSP4P38](http://www.vishay.com/ppg?82474&documents)
 
 
 
