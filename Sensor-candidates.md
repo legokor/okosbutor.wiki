@@ -35,6 +35,12 @@ http://shura.shu.ac.uk/12088/1/UJEEE2-14901653.pdf
 
 ## Infrared szenzorhoz
 
+### [VSLB3940](http://www.vishay.com/ppg?81931&documents)
+
+
+
+***
+
 1. Alapok
 
     Fogalmak: [sugárerősség](https://hu.wikipedia.org/wiki/Sug%C3%A1rer%C5%91ss%C3%A9g), [u.e. angolul](https://en.wikipedia.org/wiki/Radiant_intensity), fénymérés [módja](http://www.vishay.com/docs/80096/measurem.pdf) 
